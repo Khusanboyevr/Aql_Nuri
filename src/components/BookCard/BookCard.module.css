@@ -40,7 +40,8 @@
   transform: scale(1.05);
 }
 
-.badgeDiscount, .badgeOut {
+.badgeDiscount,
+.badgeOut {
   position: absolute;
   top: 12px;
   left: 12px;
@@ -137,7 +138,7 @@
 }
 
 .cartBtn {
-  width: 40px;
+  width: 41px;
   height: 40px;
   border-radius: var(--radius-full);
   background-color: var(--color-primary-light);
@@ -150,7 +151,7 @@
 
 .cartBtn:hover:not(.disabled) {
   background-color: var(--color-primary);
-  color: white;
+  color: rgb(255, 248, 248);
   transform: scale(1.05);
 }
 
