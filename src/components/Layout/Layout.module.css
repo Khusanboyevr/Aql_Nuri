@@ -1,0 +1,236 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--nav-height);
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+}
+
+.headerContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 24px;
+}
+
+.logoGroup {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-primary);
+}
+
+.logoIcon {
+  font-size: 28px;
+}
+
+.mobileMenuBtn {
+  display: none;
+  color: var(--color-text-primary);
+}
+
+.searchBar {
+  flex: 1;
+  max-width: 500px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 16px;
+  color: var(--color-text-secondary);
+}
+
+.searchInput {
+  width: 100%;
+  height: 44px;
+  padding: 0 16px 0 48px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg-main);
+  font-family: inherit;
+  font-size: 15px;
+  transition: all var(--transition-fast);
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  background-color: var(--color-bg-surface);
+  box-shadow: 0 0 0 4px var(--color-primary-light);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navLink, .cartBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+  font-size: 15px;
+  transition: color var(--transition-fast);
+  position: relative;
+}
+
+.navLink:hover, .cartBtn:hover {
+  color: var(--color-primary);
+}
+
+.cartBtn {
+  padding: 8px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-bg-main);
+}
+
+.cartBtn:hover {
+  background-color: var(--color-primary-light);
+}
+
+.cartBadge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background-color: var(--color-secondary);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  border: 2px solid white;
+}
+
+.navText {
+  display: none;
+}
+
+.main {
+  flex: 1;
+  padding-bottom: 60px;
+}
+
+.footer {
+  background-color: var(--color-bg-surface);
+  border-top: 1px solid var(--color-border);
+  padding: 64px 0 32px;
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+
+.footerText {
+  margin-top: 16px;
+  max-width: 300px;
+}
+
+.footerTitle {
+  font-size: 16px;
+  margin-bottom: 24px;
+  color: var(--color-text-primary);
+}
+
+.footerList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footerList a {
+  color: var(--color-text-secondary);
+  transition: color var(--transition-fast);
+}
+
+.footerList a:hover {
+  color: var(--color-primary);
+}
+
+.footerBottom {
+  text-align: center;
+  padding-top: 32px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-tertiary);
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  .navText {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .mobileMenuBtn {
+    display: block;
+  }
+  
+  .searchBar {
+    display: none;
+  }
+  
+  .nav {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--color-bg-surface);
+    flex-direction: column;
+    padding: 32px 24px;
+    align-items: flex-start;
+    transform: translateX(-100%);
+    transition: transform var(--transition-normal);
+  }
+  
+  .navOpen {
+    transform: translateX(0);
+  }
+  
+  .navLink, .cartBtn {
+    width: 100%;
+    padding: 16px 0;
+    font-size: 18px;
+    border-bottom: 1px solid var(--color-border);
+    justify-content: flex-start;
+  }
+  
+  .navText {
+    display: block;
+  }
+  
+  .footerGrid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

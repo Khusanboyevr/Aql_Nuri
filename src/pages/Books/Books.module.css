@@ -1,0 +1,121 @@
+.booksPage {
+  padding: 40px 0 80px;
+  min-height: 80vh;
+}
+
+.header {
+  margin-bottom: 40px;
+}
+
+.headerTitle h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.headerTitle p {
+  color: var(--color-text-secondary);
+  font-size: 16px;
+}
+
+.filterSection {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 40px;
+  background-color: white;
+  padding: 24px;
+  border-radius: 24px;
+  border: 1px solid var(--color-border);
+}
+
+.searchContainer {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-secondary);
+}
+
+.searchInput {
+  width: 100%;
+  padding: 14px 16px 14px 48px;
+  border-radius: 14px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg-main);
+  font-size: 16px;
+  transition: all 0.2s;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  background-color: white;
+  box-shadow: 0 0 0 4px var(--color-primary-light);
+}
+
+.categories {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.catBtn {
+  padding: 10px 20px;
+  border-radius: 12px;
+  background-color: var(--color-bg-main);
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.catBtn:hover {
+  background-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.catBtn.active {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.booksGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 32px;
+}
+
+.emptyState {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  text-align: center;
+  color: var(--color-text-secondary);
+}
+
+.emptyState h3 {
+  color: var(--color-text-primary);
+  margin: 16px 0 8px;
+  font-size: 24px;
+}
+
+.emptyState p {
+  margin-bottom: 24px;
+}
+
+@media (max-width: 768px) {
+  .booksGrid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+  }
+}
