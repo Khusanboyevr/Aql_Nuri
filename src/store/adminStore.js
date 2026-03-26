@@ -22,8 +22,9 @@ const useAdminStore = create(
 
       // Orders State
       orders: [
-        { id: 'KUZ54921', customer: 'Aliyev Vali', phone: '+998901234567', date: '26 Mart, 2026', total: 105000, status: 'waiting', books: ['Atom Odatlar'] },
-        { id: 'KUZ10345', customer: 'Aziz Mahmudov', phone: '+998939998877', date: '10 Yanvar, 2026', total: 45000, status: 'confirmed', books: ['Sapiens'] },
+        { id: 'ORD001', customerName: 'Aliyev Vali', books: ['Atom Odatlar'], totalPrice: 45000, status: 'Waiting', date: '2026-03-26' },
+        { id: 'ORD002', customerName: 'Aziza Rahimova', books: ['Sapiens', 'O\'tkan kunlar'], totalPrice: 107000, status: 'Checking', date: '2026-03-25' },
+        { id: 'ORD003', customerName: 'Javohir Toshpulov', books: ['Boy ota, kambag\'al ota'], totalPrice: 38000, status: 'Confirmed', date: '2026-03-24' },
       ],
 
       // Auth Actions
